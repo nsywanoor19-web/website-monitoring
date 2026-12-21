@@ -298,6 +298,58 @@ st.markdown(
         font-weight: 600;
     }
 
+    /* FIX TEXT READABILITY - STREAMLIT MAIN AREA */
+    [data-testid="stMain"] .stMarkdown p,
+    [data-testid="stMain"] .stMarkdown li,
+    [data-testid="stMain"] [data-testid="stCaptionContainer"],
+    [data-testid="stMain"] [data-testid="stCaptionContainer"] p,
+    [data-testid="stMain"] [data-testid="stWidgetLabel"],
+    [data-testid="stMain"] [data-testid="stWidgetLabel"] p {
+        color: #334155 !important;
+        opacity: 1 !important;
+    }
+
+    /* Main page headings */
+    [data-testid="stMain"] h1,
+    [data-testid="stMain"] h2,
+    [data-testid="stMain"] h3,
+    [data-testid="stMain"] h4 {
+        color: #0F172A !important;
+    }
+
+    /* Small notes */
+    [data-testid="stMain"] .small-note {
+        color: #475569 !important;
+        opacity: 1 !important;
+    }
+
+    /* FIX SLO METRIC READABILITY */
+    [data-testid="stMain"] [data-testid="stMetricLabel"],
+    [data-testid="stMain"] [data-testid="stMetricLabel"] p {
+        color: #334155 !important;
+        opacity: 1 !important;
+    }
+
+    [data-testid="stMain"] [data-testid="stMetricValue"],
+    [data-testid="stMain"] [data-testid="stMetricValue"] div {
+        color: #0F172A !important;
+        opacity: 1 !important;
+    }
+
+    [data-testid="stMain"] [data-testid="stMetricDelta"] {
+        color: #475569 !important;
+        opacity: 1 !important;
+    }
+
+    /* FIX DASHBOARD DETAIL PEMERIKSAAN */
+    [data-testid="stMain"] [data-testid="stExpander"] summary,
+    [data-testid="stMain"] [data-testid="stExpander"] summary p,
+    [data-testid="stMain"] [data-testid="stExpander"] summary span {
+        color: #334155 !important;
+        opacity: 1 !important;
+    }
+
+
     </style>
     """,
     unsafe_allow_html=True,
